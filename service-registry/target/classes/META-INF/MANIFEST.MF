@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Built-By: syedz
+Build-Jdk: 21.0.10
+Implementation-Title: service-registry
+Implementation-Version: 1.0.0
+Implementation-Vendor-Id: com.loadbalance
+Implementation-URL: https://projects.spring.io/spring-boot/#/spring-boot
+ -starter-parent/service-registry
+Created-By: Maven Integration for Eclipse
+

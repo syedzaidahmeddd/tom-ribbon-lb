@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.loadbalance</groupId>
+    <artifactId>lb-demo</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <name>lb-demo</name>
+    <description>Spring Boot Ribbon Load Balancing Demo</description>
+
+    <modules>
+        <module>service-registry</module>
+        <module>backend-node</module>
+        <module>backend-node-2</module>
+        <module>gateway-client</module>
+    </modules>
+</project>
